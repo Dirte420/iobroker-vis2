@@ -4,7 +4,7 @@
     "style": {}
   },
   "widgets": {
-    "w004779": {
+    "w005477": {
       "tpl": "tplValueFloat",
       "data": {
         "bindings": [],
@@ -39,11 +39,12 @@
         "letter-spacing": null,
         "word-spacing": null,
         "width": "110",
-        "height": "40"
+        "height": "40",
+        "z-index": 2
       },
       "widgetSet": "basic"
     },
-    "w004780": {
+    "w005478": {
       "tpl": "tplValueFloat",
       "data": {
         "bindings": [],
@@ -69,11 +70,12 @@
         "text-align": "center",
         "font-size": "x-large",
         "width": "110",
-        "height": "40"
+        "height": "40",
+        "z-index": 3
       },
       "widgetSet": "basic"
     },
-    "w004781": {
+    "w005479": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "alignItems": "space-between",
@@ -250,7 +252,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004782": {
+    "w005480": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [],
@@ -427,7 +429,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004783": {
+    "w005481": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [
@@ -652,7 +654,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004784": {
+    "w005482": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [],
@@ -765,7 +767,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004785": {
+    "w005483": {
       "tpl": "tplValueFloat",
       "data": {
         "bindings": [],
@@ -796,7 +798,7 @@
       },
       "widgetSet": "basic"
     },
-    "w004786": {
+    "w005484": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "alignItems": "space-between",
@@ -976,7 +978,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004787": {
+    "w005485": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [],
@@ -1051,7 +1053,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004788": {
+    "w005486": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [],
@@ -1174,7 +1176,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004789": {
+    "w005487": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [],
@@ -1322,7 +1324,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004790": {
+    "w005488": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [],
@@ -1470,7 +1472,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004921": {
+    "w005489": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [],
@@ -1545,7 +1547,7 @@
       },
       "widgetSet": "vis-2-widgets-inventwo"
     },
-    "w004922": {
+    "w005490": {
       "tpl": "tplInventwoWidgetUniversal",
       "data": {
         "bindings": [],
