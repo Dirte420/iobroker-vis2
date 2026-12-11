@@ -1,0 +1,38 @@
+{
+    "name": "sonos1",
+    "parentId": "cf2c14d7-6a73-4307-a105-00b357a2b426",
+    "settings": {
+        "style": {},
+        "layout": "grid",
+        "sections": []
+    },
+    "widgets": {
+        "w005705": {
+            "tpl": "tplSonosControl",
+            "widgetSet": "sonos",
+            "data": {
+                "bindings": [],
+                "oid": "nothing_selected",
+                "instance": "0",
+                "g_common": true,
+                "showRooms": true,
+                "g_parts": true,
+                "showGroups": true,
+                "showVolume": true,
+                "showLibrary": true,
+                "noCard": false
+            },
+            "style": {
+                "bindings": [],
+                "left": "0",
+                "top": "0",
+                "width": "1193",
+                "height": "600",
+                "position": ""
+            }
+        }
+    },
+    "activeWidgets": [],
+    "filterList": [],
+    "rerender": false
+}
