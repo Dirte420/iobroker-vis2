@@ -2346,6 +2346,7 @@
         "oid": "local_viewId",
         "count": 300,
         "g_common": true,
+        "contains_view_0": "home1",
         "contains_view_1": "home1",
         "contains_view_2": "rooms1",
         "contains_view_3": "services1",
